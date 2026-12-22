@@ -1,0 +1,6 @@
+.env
+__pycache__/
+.pytest_cache/
+# ajustes de porta desta máquina
+docker-compose.override.yml
+.wtest
