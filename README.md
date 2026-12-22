@@ -175,6 +175,8 @@ o lado do host, por exemplo `ports: !override ["8081:8080"]`.
 2. No `.env`, troque `PG_DSN` pela connection string do *Session pooler* (com `?sslmode=require`) e suba sem o Postgres local: `docker compose up -d --build`.
 3. No Streamlit Community Cloud, crie um app com `dashboard/app.py` e, em *Secrets*, coloque `PG_DSN = "..."`.
 
+Para rodar tudo 24/7 de graça numa VM da Oracle Cloud, com IP fixo, veja [docs/deploy-oracle.md](docs/deploy-oracle.md).
+
 ## Testes
 
 ```bash
